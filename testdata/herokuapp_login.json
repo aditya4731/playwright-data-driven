@@ -1,0 +1,5 @@
+[
+  {"case": "valid", "username": "tomsmith", "password": "SuperSecretPassword!", "expected": "You logged into a secure area!"},
+  {"case": "bad_user", "username": "nobody", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"case": "bad_password", "username": "tomsmith", "password": "wrong", "expected": "Your password is invalid!"}
+]
