@@ -1,5 +1,7 @@
 # playwright-data-driven
 
+[![tests](https://github.com/aditya4731/playwright-data-driven/actions/workflows/tests.yml/badge.svg)](https://github.com/aditya4731/playwright-data-driven/actions) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 Data-driven UI tests with Python, pytest and Playwright. Test inputs live in CSV, JSON and Excel files under `testdata/`, and one loader turns any of them into `pytest.mark.parametrize` cases.
 
 Targets: [saucedemo.com](https://www.saucedemo.com) and [the-internet.herokuapp.com](https://the-internet.herokuapp.com). All data is synthetic or the sites' public demo credentials.
